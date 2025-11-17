@@ -1,4 +1,4 @@
-!# /usr/bin/env ruby
+#! /usr/bin/env ruby
 
 require_relative 'bike'
 require_relative 'rental'
